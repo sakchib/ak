@@ -1,0 +1,7 @@
+Date,Category,Product,Region,Warehouse,Supplier,Inventory Level,Average Inventory,Units Sold,Backorder,Lead Time (Days),Cost of Goods,Transportation Cost,Warehouse Capacity,Order Accuracy (%),Order Status
+2025-01-01,Electronics,Laptop,North,WH-A,Supplier X,450,500,120,10,7,65000,3200,1000,98,Completed
+2025-01-02,Electronics,Tablet,South,WH-B,Supplier Y,300,350,95,5,5,42000,2100,800,97,Completed
+2025-01-03,Furniture,Office Chair,West,WH-C,Supplier Z,600,620,80,0,10,28000,1800,1200,99,Completed
+2025-01-04,Clothing,Jacket,East,WH-A,Supplier X,520,540,150,20,6,19000,1400,1000,96,Backorder
+2025-01-05,Electronics,Smartphone,North,WH-B,Supplier Y,700,750,300,15,4,120000,5000,800,97,Completed
+2025-01-06,Furniture,Desk,South,WH-C,Supplier Z,200,230,60,25,12,35000,2600,1200,94,Backorder
